@@ -1,0 +1,7 @@
+3 types 82 undominated 8 x k d 0 72 30 minus log2(bound) 61.070313286493075
+4 types 93 undominated 7 x k d 128 58 16 minus log2(bound) 74.94065198585054
+5 types 86 undominated 5 x k d 37 70 16 minus log2(bound) 62.58110475629263
+two branches 5555449/86608 at 52
+b 8 LLL safety factors at least 65.536 3.2234965225157506
+b 9 LLL safety factors at least 75.16127381962053 282.43319887011626
+PASS

@@ -1,0 +1,5 @@
+Maximum absolute age-2 excess = 14
+j= 3 max D= 30 worst tail at (x,D,h,b2) (128, 30, 246, 10) -log2(bound)= 61.070313286493075
+j= 4 max D= 22 worst tail at (x,D,h,b2) (128, 16, 215, -6) -log2(bound)= 74.94065198585054
+j= 5 max D= 16 worst tail at (x,D,h,b2) (37, 16, 40, 6) -log2(bound)= 62.58110475629263
+Incomparable bound, lower exponent 1387684/21749 63.80449675847166 at s = 54

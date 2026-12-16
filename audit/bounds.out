@@ -1,0 +1,8 @@
+b 9 maximum total absolute excess 36
+b 10 maximum total absolute excess 68
+b 11 maximum total absolute excess 106
+b 12 maximum total absolute excess 158
+b=8 two-terminal lower exponent 5555449/86608 at 52
+b 8 two local lemma inequalities passed 10995116277760 1208925819614629174706176
+b 9 two local lemma inequalities passed 706952510871552 4130428534112329328517709824
+The two C++ certificates match the JSON data exactly.

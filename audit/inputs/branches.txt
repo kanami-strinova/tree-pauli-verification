@@ -1,0 +1,94 @@
+degree2.json
+height 1 states 2
+height 2 states 4
+height 3 states 6
+height 4 states 7
+height 5 states 8
+height 6 states 8
+Exact simultaneous closure confirmed.
+degree4.json
+height 1 states 2
+height 2 states 16
+height 3 states 100
+height 4 states 265
+height 5 states 348
+height 6 states 385
+height 7 states 412
+height 8 states 435
+height 9 states 454
+height 10 states 459
+height 11 states 459
+Exact simultaneous closure confirmed.
+degree5.json
+height 1 states 2
+height 2 states 32
+height 3 states 272
+height 4 states 1158
+height 5 states 2268
+height 6 states 2699
+height 7 states 2700
+height 8 states 2700
+Exact simultaneous closure confirmed.
+degree6.json
+height 1 states 2
+height 2 states 64
+height 3 states 684
+height 4 states 3807
+height 5 states 12405
+height 6 states 18791
+height 7 states 19659
+height 8 states 19659
+Exact simultaneous closure confirmed.
+rows16.json
+height 1 states 2 2
+height 2 states 8 8
+height 3 states 32 32
+height 4 states 70 82
+height 5 states 104 118
+height 6 states 108 144
+height 7 states 135 151
+height 8 states 138 167
+height 9 states 152 172
+height 10 states 157 183
+height 11 states 164 191
+height 12 states 173 201
+height 13 states 183 208
+height 14 states 187 216
+height 15 states 187 220
+height 16 states 187 220
+Exact simultaneous closure confirmed.
+rows17.json
+height 1 states 2 2
+height 2 states 8 8
+height 3 states 32 28
+height 4 states 70 48
+height 5 states 94 60
+height 6 states 117 89
+height 7 states 146 99
+height 8 states 154 106
+height 9 states 162 111
+height 10 states 167 112
+height 11 states 167 117
+height 12 states 174 117
+height 13 states 174 117
+Exact simultaneous closure confirmed.
+rows18.json
+height 1 states 2 2
+height 2 states 8 8
+height 3 states 32 32
+height 4 states 88 78
+height 5 states 161 124
+height 6 states 194 180
+height 7 states 250 195
+height 8 states 267 219
+height 9 states 290 234
+height 10 states 302 252
+height 11 states 315 263
+height 12 states 329 266
+height 13 states 330 273
+height 14 states 337 273
+height 15 states 337 275
+height 16 states 339 275
+height 17 states 339 276
+height 18 states 339 276
+Exact simultaneous closure confirmed.

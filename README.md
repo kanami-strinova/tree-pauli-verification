@@ -1,0 +1,57 @@
+# Optimal Pauli verification on trees
+
+[Short-window code and limits](short.md) · [Diameter ≤ 4](radius-two.md) · [Diameter 5](diameter-five.md) · [中文概要](README.zh.md) · [Proof in Chinese](audit/reviewed_theorem.md) · [Algorithm](algorithm.md) · [Reusable tables](universal.md) · [Audit](audit/README.md)
+
+**Research preview. Not peer reviewed.** This repository contains a proposed extremal theorem, finite certificates, verification logs and a protocol generator. The derivations and computations have been internally checked. External peer review and literature priority remain open.
+
+## What is being counted?
+
+Consider finite trees with at least one edge. A setting specifies an $X$, $Y$ or $Z$ measurement at every vertex. We count distinct positive-probability settings in a nonadaptive protocol with perfect completeness and spectral gap exactly $2/3$. Unequal probabilities are allowed. This count does not determine how many experimental repetitions are needed.
+
+Let $s(T)$ be the minimum support of such a protocol and let $S(d)$ be the worst value of $s(T)$ over trees of maximum degree at most $d$.
+
+$$
+S(d)=3\cdot 2^{d-1}\quad(d=1,2\ \text{or}\ d\ge4),
+\qquad S(3)\in\{12,14,15,16\}.
+$$
+
+For example, every tree of maximum degree at most four admits at most 24 settings. Two adjacent centers with three leaves each already require all 24. Extending one leaf by an arbitrarily long path preserves that exact answer. The theorem gives a worst-case value. Different trees with the same maximum degree can require different numbers of settings.
+
+The lower bound uses uniformity of all neighbor patterns whenever the center is active. Adjacent degree-$d$ vertices force $2^d+2^{d-1}$ disjoint positive-weight groups. The main upper-bound issue is to control errors that span several branches at arbitrary heights. The [proof](audit/reviewed_theorem.md) uses finite recursive certificates at degrees up to eight and local random matchings above that. The [algorithm](algorithm.md) makes the higher-degree construction effective on an input tree. A [separate argument](universal.md) shows that a finite reusable transition table suffices for each higher degree. Its preprocessing cost is very large. The generator avoids building this full table.
+
+## Exact counts for individual trees
+
+[Diameter at most four](radius-two.md) admits a closed formula. The local tests alone cease to guarantee the optimal gap at diameter five. We give a [separate exact construction for diameter five](diameter-five.md) using the central edge and an explicit check of crossing parities. The automatic solver returns a minimum-support protocol in both ranges. For larger diameters it provides an upper bound. See [prior results and overlaps](prior-results.md) before attributing novelty to any special case.
+
+## Try it
+
+Use Python 3.10 or later with the standard library. Run from this directory.
+
+```sh
+python -B tools/solve.py examples/diameter5.txt --check > five.json
+python -B tools/check_five.py
+python -B tools/solve.py examples/double_star4.txt --check > protocol.json
+python -B tools/solve.py examples/double_star9.txt --seed 37 --check > protocol9.json
+python -B tools/solve.py examples/fork9.txt --check > fork.json
+python -B -m unittest discover -s tools -v
+python -B audit/audit.py
+```
+
+An edge list has one pair of whitespace-separated integers per line, labels $0$ through $n-1$, and optional `#` comments. Omit the filename to read standard input. JSON goes to standard output. Diagnostics go to standard error. Positions in each `pauli` string follow vertex order. Each probability equals its integer `numerator` divided by the common `denominator`. Identical words are merged.
+
+* Auto mode first solves diameter at most five exactly, including the minimum number of settings. Otherwise at degrees 1–8 it uses fixed certificates. At degree 3 it uses a 16-slot unequal-weight construction. The 12-setting question for all subcubic trees is open.
+* For the remaining trees at degrees 9 and above, the generator checks the local conditions of the proof on the actual tree and repairs violations by resampling. The optional seed is for reproducible pseudorandom examples. Resource demands increase rapidly with degree and with the number of nearby branches.
+* With `--check` the output is additionally checked using the binary Pauli equations on **all** nonzero graph-basis errors for $n\le18$. Larger trees get additional local checks only. The 18-vertex double star gives 768 words and 262,143 nonzero errors. The eight-vertex example gives 24 words and 255 errors.
+* `audit/audit.py` checks archived results and the input manifest. To rebuild the computational audit, see the [instructions](audit/README.md) for `--rerun` and the C++ toolchain. This can be much more expensive. Keep the file bytes in `audit/` intact for digest checks.
+
+## Acceptance rule
+
+For each measured word take the forest induced by vertices measured in $X$ or $Y$. For every component $A$ test the product of its graph-state stabilizer generators $K_v=X_v\prod_{u\sim v}Z_u$. The protocol accepts if all these products have eigenvalue $+1$.
+
+In terms of measured outcomes in $\{-1,+1\}$, multiply the outcomes in $A$ and those at outside vertices with an odd number of neighbors in $A$. Require the product to equal $(-1)^{|E(A)|+t/2}$, where $t$ counts the odd-degree vertices in $A$. The sign follows by moving all $X$ factors to the left, then using $XZ=-iY$ at those $t$ vertices. See the [component lemma](audit/inputs/prior_tree_lemmas.md).
+
+## Relation to previous work
+
+[Li, Wu, Li and Zhu, Supplement S3.1](https://arxiv.org/pdf/2612.17315#page=13) already give a joining rule yielding the double-star upper bound. The question here is whether the same budget works for **all** trees with bounded maximum degree, irrespective of size. See the [literature comparison and its limitations](audit/related_work_delta.md). The resampling argument uses [Moser and Tardos, Theorem 1.2](https://arxiv.org/pdf/0903.0544#page=3).
+
+See the [short-window option](short.md) for the execution report and resource limits. The archived audit predates the algorithmic extensions. Its statement that the high-degree argument is existential describes that earlier version. The [short-window implementation](short.md) includes a finite-size check. The formal universal branch exceeds physical memory and Python indexing limits at its stated threshold.

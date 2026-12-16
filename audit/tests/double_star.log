@@ -1,0 +1,8 @@
+degree 2 phase 0 settings 6 nonzero errors 15 maximum 2 of 6 at 13 errors
+degree 3 phase 0 settings 14 nonzero errors 63 maximum 8 of 24 at 29 errors
+degree 3 phase 1 settings 14 nonzero errors 63 maximum 8 of 24 at 29 errors
+degree 4 phase 0 settings 24 nonzero errors 255 maximum 8 of 24 at 61 errors
+degree 5 phase 0 settings 48 nonzero errors 1023 maximum 16 of 48 at 123 errors
+degree 6 phase 0 settings 96 nonzero errors 4095 maximum 32 of 96 at 251 errors
+degree 7 phase 0 settings 192 nonzero errors 16383 maximum 64 of 192 at 507 errors
+degree 8 phase 0 settings 384 nonzero errors 65535 maximum 128 of 384 at 1019 errors

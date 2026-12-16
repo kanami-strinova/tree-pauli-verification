@@ -1,0 +1,4 @@
+b=8, maximum absolute age-2 excess 14
+j=3, max threshold 30, probability below 2^-60
+j=4, max threshold 22, probability below 2^-74
+j>=5, max threshold 16, probability below 2^-62

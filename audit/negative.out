@@ -1,0 +1,7 @@
+Swapped slots 0 and 2 on the phase-0 left edge. Local checks still pass.
+verify detected failure ('failure', 0, 4)
+check_linear detected failure ('dependent', 4, 0)
+Direct enumeration of 32767 nonzero syndromes
+Worst acceptance before and after, in units of 1/24: 8 9
+Witness (root 1, breadth first): [5, 7, 10, 11, 14, 15]
+Its acceptance before and after: 8 9

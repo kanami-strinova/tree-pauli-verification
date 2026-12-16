@@ -1,0 +1,33 @@
+height 2 counts 254 total 254 bad 0 sec 0.002 : 192/254 
+height 3 counts 3556 total 3810 bad 0 sec 0.002 : 149/4 150/10 151/12 152/22 153/18 154/38 155/62 156/154 157/230 158/424 159/442 160/724 161/442 162/424 163/230 164/154 165/62 166/38 167/18 168/22 169/12 170/10 171/4 
+height 4 counts 24899 total 28709 bad 0 sec 0.007 : 129/3 131/12 132/30 133/77 134/170 135/347 136/578 137/1296 138/2410 139/3638 140/4328 141/4026 142/3226 143/2234 144/1246 145/670 146/308 147/160 148/76 149/42 150/14 151/4 152/4 
+height 5 counts 171946 total 200655 bad 0 sec 0.036 : 129/11506 130/27774 131/42042 132/41698 133/28456 134/13478 135/5078 136/1480 137/364 138/60 139/10 
+height 6 counts 670182 total 870837 bad 0 sec 0.21 : 129/476024 130/163042 131/28314 132/2662 133/140 
+height 7 counts 741364 total 1612201 bad 0 sec 0.755 : 129/724978 130/16200 131/186 
+height 8 counts 274066 total 1886267 bad 0 sec 1.286 : 129/274066 
+height 9 counts 15240 total 1901507 bad 0 sec 1.488 : 129/15240 
+height 10 counts 0 total 1901507 bad 0 sec 1.498 : 
+spine 7 unique 1901507 maxheight 9
+full pairs 75930306292029
+direction pair 0 checked. Violations 0
+direction pair 3 checked. Violations 0
+direction pair 1 checked. Violations 0
+direction pair 2 checked. Violations 0
+direction pair 4 checked. Violations 0
+direction pair 5 checked. Violations 0
+direction pair 6 checked. Violations 0
+direction pair 7 checked. Violations 0
+direction pair 8 checked. Violations 0
+direction pair 9 checked. Violations 0
+direction pair 10 checked. Violations 0
+direction pair 11 checked. Violations 0
+direction pair 12 checked. Violations 0
+direction pair 13 checked. Violations 0
+direction pair 14 checked. Violations 0
+direction pair 15 checked. Violations 0
+direction pair 16 checked. Violations 0
+direction pair 17 checked. Violations 0
+direction pair 18 checked. Violations 0
+direction pair 19 checked. Violations 0
+Verified all masks for the given permutations.
+direction pair 20 checked. Violations 0
