@@ -4,6 +4,12 @@
 
 **Research preview. Not peer reviewed.** This repository contains a proposed extremal theorem, finite certificates, verification logs and a protocol generator. The derivations and computations have been internally checked. External peer review and literature priority remain open.
 
+## Same degree sequence, unbounded separation
+
+[Regular graphs and subdivisions](regular-graphs/README.md) · [Proof in Chinese](regular-graphs/regularnotes.pdf)
+
+At gap $2/3$, the new proof proposes an unbounded setting count for typical 4-regular bipartite graphs. Start from the same such graph and insert 96 vertices on each edge, or put all those vertices on a single edge. Both graphs are bipartite with the same degree sequence and cycle rank. The first admits 72 equally weighted rows. The second retains the asymptotic lower bound. The proof uses an entropy argument for the lower bound and finite rank certificates for the construction. The accompanying programs check finite steps. AI contributed substantially to the research and writing.
+
 ## Verification beyond trees and at smaller gaps
 
 [Proofs and reproduction guide](extensions/README.md) · [Cactus graphs and cycle rank (PDF)](extensions/cactusnotes.pdf) · [Tree tradeoffs and double stars (PDF)](extensions/gapnotes.pdf)

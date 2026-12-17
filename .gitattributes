@@ -5,3 +5,5 @@ diameter-six/*.txt -text
 diameter-six/**/*.log -text
 extensions/** text eol=lf
 extensions/*.pdf binary
+regular-graphs/** text eol=lf
+regular-graphs/*.pdf binary
