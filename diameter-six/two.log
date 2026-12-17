@@ -1,0 +1,19 @@
+2 LH passed 12
+2 HH passed 12
+3 LH passed 24
+3 HH passed 24
+4 LH passed 48
+4 HH passed 48
+5 LH passed 96
+5 HH passed 96
+6 LH passed 192
+6 HH passed 192
+7 LH passed 384
+7 HH passed 384
+all D<=4 pairs 961
+((8, 8, 6, 4), (7, 6, 6, 4)) 660 passed
+((7, 5, 4, 4), (4, 4, 3, 2, 1, 1)) 300 passed
+((4, 3, 2, 2, 1, 1, 1), (7, 6, 3, 1)) 340 passed
+((7,), (1, 1, 1, 1, 1, 1)) 289 passed
+((6,), (6,)) 130 passed
+((1, 1, 1, 1, 1, 1), (1, 1, 1, 1, 1, 1, 1)) 289 passed

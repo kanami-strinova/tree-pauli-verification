@@ -1,2 +1,5 @@
 * text=auto
 audit/** -text
+diameter-six/*.json -text
+diameter-six/*.txt -text
+diameter-six/**/*.log -text

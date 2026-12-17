@@ -6,3 +6,6 @@ __pycache__/
 /.venv/
 /protocol*.json
 /fork.json
+/d6.json
+/diameter-six/independent/checkpoint*.jsonl
+/diameter-six/independent/rank

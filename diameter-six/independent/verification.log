@@ -1,0 +1,41 @@
+degree4.json 33 SHA256 7e606ff1be4caadb6115bd92314dc08a363797f4994566c3b47b1b8982319388
+subcubic.json 8 SHA256 9f5c94c622661f903124d134bb4d8d8eb61295bd7e2586b2dc63fadd3034a92c
+Negative control: P6 with gap 1/2 rejected as expected. Rank failure: n=6 selected mask in decreasing-weight order 50 rank 5 weight 3
+ 1: n= 7 rows= 6 minimal_overweight=     20 min_rank= 7
+ 2: n=10 rows=10 minimal_overweight=    176 min_rank=10
+ 3: n= 9 rows=10 minimal_overweight=    176 min_rank= 9
+ 4: n= 9 rows=10 minimal_overweight=    176 min_rank= 9
+ 5: n=13 rows=11 minimal_overweight=    372 min_rank=13
+ 6: n=11 rows=11 minimal_overweight=    372 min_rank=11
+ 7: n=10 rows=11 minimal_overweight=    372 min_rank=10
+ 8: n=22 rows=12 minimal_overweight=    792 min_rank=22
+ 9: n=13 rows=18 minimal_overweight=  20192 min_rank=13
+10: n=11 rows=18 minimal_overweight=  20192 min_rank=11
+11: n=11 rows=18 minimal_overweight=  20192 min_rank=11
+12: n=17 rows=19 minimal_overweight=  44192 min_rank=17
+13: n=15 rows=19 minimal_overweight=  44192 min_rank=15
+14: n=13 rows=19 minimal_overweight=  44192 min_rank=13
+15: n=12 rows=19 minimal_overweight=  44192 min_rank=12
+16: n=11 rows=19 minimal_overweight=  44192 min_rank=11
+17: n=29 rows=20 minimal_overweight=  85664 min_rank=29
+18: n=25 rows=20 minimal_overweight=  85664 min_rank=25
+19: n=24 rows=20 minimal_overweight=  85664 min_rank=24
+20: n=16 rows=20 minimal_overweight=  89828 min_rank=16
+21: n=25 rows=21 minimal_overweight= 170612 min_rank=25
+22: n=21 rows=21 minimal_overweight= 183464 min_rank=21
+23: n=15 rows=21 minimal_overweight= 183464 min_rank=15
+24: n=13 rows=21 minimal_overweight= 183464 min_rank=13
+25: n=33 rows=22 minimal_overweight= 338504 min_rank=33
+26: n=28 rows=22 minimal_overweight= 338504 min_rank=28
+27: n=28 rows=22 minimal_overweight= 338504 min_rank=28
+28: n=26 rows=22 minimal_overweight= 338504 min_rank=26
+29: n=37 rows=23 minimal_overweight= 667964 min_rank=37
+30: n=31 rows=23 minimal_overweight= 667964 min_rank=31
+31: n=30 rows=23 minimal_overweight= 667964 min_rank=30
+32: n=29 rows=23 minimal_overweight= 667964 min_rank=29
+33: n=53 rows=24 minimal_overweight=1307504 min_rank=53
+Certificates: 33 rank tests: 6685192 covered nonzero errors: 9007350273064031
+Degree <= 3 matching lower bounds: [(6, 1), (10, 7), (11, 12), (12, 176)]
+Optimal coverage 196 maximal shapes 8
+Degree <= 4 matching lower bounds: [(6, 1), (10, 7), (11, 12), (12, 176), (18, 12), (19, 38), (20, 1447), (21, 59), (22, 2693), (23, 1406), (24, 75245)]
+Optimal coverage 81096 maximal shapes 33

@@ -1,0 +1,19 @@
+2 LH states 28
+2 HH states 28
+3 LH states 100
+3 HH states 100
+4 LH states 264
+4 HH states 264
+5 LH states 674
+5 HH states 674
+6 LH states 1628
+6 HH states 1628
+7 LH states 3798
+7 HH states 3798
+checked 961 inputs of maximum degree <=4
+((8, 8, 6, 4), (7, 6, 6, 4)) states 2376
+((7, 5, 4, 4), (4, 4, 3, 2, 1, 1)) states 776
+((4, 3, 2, 2, 1, 1, 1), (7, 6, 3, 1)) states 816
+((7,), (1, 1, 1, 1, 1, 1)) states 510
+((6,), (6,)) states 254
+((1, 1, 1, 1, 1, 1), (1, 1, 1, 1, 1, 1, 1)) states 282

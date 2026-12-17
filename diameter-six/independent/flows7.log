@@ -1,0 +1,849 @@
+degree7.json 847 SHA256 948941fa5cda30a51d40684fbbc870815d91a5f6769913c5a34b72fafe43bee4
+case   1 n= 14 rows=131 peak_flow_states=256
+case   2 n= 16 rows=133 peak_flow_states=256
+case   3 n= 17 rows=130 peak_flow_states=256
+case   4 n= 17 rows=130 peak_flow_states=152
+case   5 n= 18 rows=137 peak_flow_states=256
+case   6 n= 18 rows=131 peak_flow_states=152
+case   7 n= 19 rows=133 peak_flow_states=152
+case   8 n= 19 rows=131 peak_flow_states=152
+case   9 n= 20 rows=145 peak_flow_states=256
+case  10 n= 20 rows=137 peak_flow_states=152
+case  11 n= 21 rows=145 peak_flow_states=152
+case  12 n= 21 rows=133 peak_flow_states=152
+case  13 n= 21 rows=131 peak_flow_states=256
+case  14 n= 22 rows=161 peak_flow_states=256
+case  15 n= 22 rows=132 peak_flow_states=256
+case  16 n= 22 rows=130 peak_flow_states=6
+case  17 n= 23 rows=137 peak_flow_states=152
+case  18 n= 23 rows=134 peak_flow_states=256
+case  19 n= 24 rows=138 peak_flow_states=256
+case  20 n= 25 rows=145 peak_flow_states=152
+case  21 n= 25 rows=146 peak_flow_states=256
+case  22 n= 27 rows=161 peak_flow_states=152
+case  23 n= 27 rows=133 peak_flow_states=256
+case  24 n= 28 rows=135 peak_flow_states=256
+case  25 n= 29 rows=134 peak_flow_states=272
+case  26 n= 29 rows=139 peak_flow_states=256
+case  27 n= 29 rows=136 peak_flow_states=256
+case  28 n= 29 rows=131 peak_flow_states=14
+case  29 n= 30 rows=132 peak_flow_states=272
+case  30 n= 30 rows=147 peak_flow_states=256
+case  31 n= 30 rows=140 peak_flow_states=256
+case  32 n= 31 rows=133 peak_flow_states=272
+case  33 n= 31 rows=148 peak_flow_states=256
+case  34 n= 31 rows=142 peak_flow_states=256
+case  35 n= 32 rows=135 peak_flow_states=272
+case  36 n= 32 rows=138 peak_flow_states=272
+case  37 n= 32 rows=150 peak_flow_states=256
+case  38 n= 33 rows=139 peak_flow_states=272
+case  39 n= 33 rows=135 peak_flow_states=288
+case  40 n= 33 rows=154 peak_flow_states=256
+case  41 n= 34 rows=134 peak_flow_states=288
+case  42 n= 34 rows=147 peak_flow_states=272
+case  43 n= 34 rows=139 peak_flow_states=320
+case  44 n= 34 rows=132 peak_flow_states=200
+case  45 n= 35 rows=136 peak_flow_states=288
+case  46 n= 35 rows=135 peak_flow_states=288
+case  47 n= 35 rows=147 peak_flow_states=384
+case  48 n= 35 rows=139 peak_flow_states=288
+case  49 n= 35 rows=146 peak_flow_states=272
+case  50 n= 35 rows=134 peak_flow_states=200
+case  51 n= 35 rows=137 peak_flow_states=256
+case  52 n= 36 rows=140 peak_flow_states=288
+case  53 n= 36 rows=163 peak_flow_states=512
+case  54 n= 36 rows=139 peak_flow_states=288
+case  55 n= 36 rows=138 peak_flow_states=200
+case  56 n= 36 rows=141 peak_flow_states=256
+case  57 n= 36 rows=133 peak_flow_states=32
+case  58 n= 37 rows=148 peak_flow_states=288
+case  59 n= 37 rows=139 peak_flow_states=320
+case  60 n= 37 rows=146 peak_flow_states=200
+case  61 n= 37 rows=134 peak_flow_states=200
+case  62 n= 37 rows=149 peak_flow_states=256
+case  63 n= 37 rows=143 peak_flow_states=256
+case  64 n= 38 rows=138 peak_flow_states=320
+case  65 n= 38 rows=147 peak_flow_states=288
+case  66 n= 38 rows=162 peak_flow_states=272
+case  67 n= 38 rows=135 peak_flow_states=200
+case  68 n= 38 rows=151 peak_flow_states=256
+case  69 n= 38 rows=144 peak_flow_states=256
+case  70 n= 39 rows=142 peak_flow_states=320
+case  71 n= 39 rows=147 peak_flow_states=384
+case  72 n= 39 rows=147 peak_flow_states=288
+case  73 n= 39 rows=139 peak_flow_states=200
+case  74 n= 39 rows=135 peak_flow_states=200
+case  75 n= 39 rows=134 peak_flow_states=272
+case  76 n= 39 rows=155 peak_flow_states=256
+case  77 n= 39 rows=152 peak_flow_states=256
+case  78 n= 40 rows=150 peak_flow_states=320
+case  79 n= 40 rows=141 peak_flow_states=320
+case  80 n= 40 rows=141 peak_flow_states=320
+case  81 n= 40 rows=138 peak_flow_states=200
+case  82 n= 40 rows=147 peak_flow_states=200
+case  83 n= 40 rows=139 peak_flow_states=200
+case  84 n= 40 rows=135 peak_flow_states=200
+case  85 n= 40 rows=136 peak_flow_states=272
+case  86 n= 40 rows=156 peak_flow_states=256
+case  87 n= 41 rows=163 peak_flow_states=512
+case  88 n= 41 rows=149 peak_flow_states=384
+case  89 n= 41 rows=149 peak_flow_states=320
+case  90 n= 41 rows=163 peak_flow_states=288
+case  91 n= 41 rows=147 peak_flow_states=200
+case  92 n= 41 rows=140 peak_flow_states=272
+case  93 n= 41 rows=137 peak_flow_states=272
+case  94 n= 41 rows=158 peak_flow_states=256
+case  95 n= 42 rows=146 peak_flow_states=384
+case  96 n= 42 rows=149 peak_flow_states=384
+case  97 n= 42 rows=165 peak_flow_states=512
+case  98 n= 42 rows=139 peak_flow_states=200
+case  99 n= 42 rows=141 peak_flow_states=200
+case 100 n= 42 rows=163 peak_flow_states=288
+case 101 n= 42 rows=148 peak_flow_states=272
+case 102 n= 42 rows=141 peak_flow_states=272
+case 103 n= 43 rows=154 peak_flow_states=384
+case 104 n= 43 rows=149 peak_flow_states=320
+case 105 n= 43 rows=146 peak_flow_states=200
+case 106 n= 43 rows=149 peak_flow_states=200
+case 107 n= 43 rows=139 peak_flow_states=200
+case 108 n= 43 rows=135 peak_flow_states=288
+case 109 n= 43 rows=149 peak_flow_states=272
+case 110 n= 43 rows=143 peak_flow_states=272
+case 111 n= 43 rows=137 peak_flow_states=64
+case 112 n= 44 rows=165 peak_flow_states=512
+case 113 n= 44 rows=165 peak_flow_states=320
+case 114 n= 44 rows=141 peak_flow_states=200
+case 115 n= 44 rows=137 peak_flow_states=288
+case 116 n= 44 rows=151 peak_flow_states=272
+case 117 n= 45 rows=153 peak_flow_states=384
+case 118 n= 45 rows=147 peak_flow_states=200
+case 119 n= 45 rows=149 peak_flow_states=200
+case 120 n= 45 rows=141 peak_flow_states=288
+case 121 n= 45 rows=138 peak_flow_states=288
+case 122 n= 45 rows=155 peak_flow_states=272
+case 123 n= 45 rows=145 peak_flow_states=256
+case 124 n= 46 rows=162 peak_flow_states=512
+case 125 n= 46 rows=162 peak_flow_states=200
+case 126 n= 46 rows=153 peak_flow_states=256
+case 127 n= 46 rows=165 peak_flow_states=320
+case 128 n= 46 rows=147 peak_flow_states=200
+case 129 n= 46 rows=141 peak_flow_states=200
+case 130 n= 46 rows=149 peak_flow_states=288
+case 131 n= 46 rows=142 peak_flow_states=288
+case 132 n= 46 rows=153 peak_flow_states=256
+case 133 n= 47 rows=169 peak_flow_states=512
+case 134 n= 47 rows=153 peak_flow_states=384
+case 135 n= 47 rows=149 peak_flow_states=200
+case 136 n= 47 rows=169 peak_flow_states=384
+case 137 n= 47 rows=139 peak_flow_states=320
+case 138 n= 47 rows=150 peak_flow_states=288
+case 139 n= 47 rows=144 peak_flow_states=288
+case 140 n= 47 rows=157 peak_flow_states=256
+case 141 n= 48 rows=169 peak_flow_states=512
+case 142 n= 48 rows=163 peak_flow_states=200
+case 143 n= 48 rows=143 peak_flow_states=320
+case 144 n= 48 rows=152 peak_flow_states=288
+case 145 n= 48 rows=159 peak_flow_states=256
+case 146 n= 49 rows=153 peak_flow_states=256
+case 147 n= 49 rows=163 peak_flow_states=200
+case 148 n= 49 rows=149 peak_flow_states=200
+case 149 n= 49 rows=151 peak_flow_states=320
+case 150 n= 49 rows=140 peak_flow_states=320
+case 151 n= 49 rows=156 peak_flow_states=288
+case 152 n= 49 rows=160 peak_flow_states=256
+case 153 n= 50 rows=165 peak_flow_states=200
+case 154 n= 50 rows=177 peak_flow_states=512
+case 155 n= 50 rows=169 peak_flow_states=384
+case 156 n= 50 rows=144 peak_flow_states=320
+case 157 n= 50 rows=138 peak_flow_states=272
+case 158 n= 50 rows=145 peak_flow_states=128
+case 159 n= 50 rows=132 peak_flow_states=28
+case 160 n= 51 rows=147 peak_flow_states=384
+case 161 n= 51 rows=152 peak_flow_states=320
+case 162 n= 51 rows=146 peak_flow_states=320
+case 163 n= 51 rows=142 peak_flow_states=272
+case 164 n= 52 rows=169 peak_flow_states=256
+case 165 n= 52 rows=165 peak_flow_states=200
+case 166 n= 52 rows=153 peak_flow_states=200
+case 167 n= 52 rows=155 peak_flow_states=384
+case 168 n= 52 rows=154 peak_flow_states=320
+case 169 n= 52 rows=150 peak_flow_states=272
+case 170 n= 52 rows=144 peak_flow_states=272
+case 171 n= 53 rows=148 peak_flow_states=384
+case 172 n= 53 rows=158 peak_flow_states=320
+case 173 n= 53 rows=152 peak_flow_states=272
+case 174 n= 53 rows=145 peak_flow_states=272
+case 175 n= 54 rows=177 peak_flow_states=512
+case 176 n= 54 rows=156 peak_flow_states=384
+case 177 n= 54 rows=156 peak_flow_states=272
+case 178 n= 54 rows=153 peak_flow_states=272
+case 179 n= 55 rows=169 peak_flow_states=200
+case 180 n= 55 rows=163 peak_flow_states=512
+case 181 n= 55 rows=150 peak_flow_states=384
+case 182 n= 55 rows=139 peak_flow_states=288
+case 183 n= 55 rows=157 peak_flow_states=272
+case 184 n= 56 rows=158 peak_flow_states=384
+case 185 n= 56 rows=143 peak_flow_states=288
+case 186 n= 56 rows=159 peak_flow_states=272
+case 187 n= 57 rows=164 peak_flow_states=512
+case 188 n= 57 rows=162 peak_flow_states=384
+case 189 n= 57 rows=151 peak_flow_states=288
+case 190 n= 57 rows=145 peak_flow_states=288
+case 191 n= 57 rows=161 peak_flow_states=256
+case 192 n= 57 rows=134 peak_flow_states=48
+case 193 n= 58 rows=177 peak_flow_states=200
+case 194 n= 58 rows=153 peak_flow_states=288
+case 195 n= 58 rows=146 peak_flow_states=288
+case 196 n= 59 rows=166 peak_flow_states=512
+case 197 n= 59 rows=136 peak_flow_states=324
+case 198 n= 59 rows=157 peak_flow_states=288
+case 199 n= 59 rows=154 peak_flow_states=288
+case 200 n= 60 rows=138 peak_flow_states=324
+case 201 n= 60 rows=140 peak_flow_states=324
+case 202 n= 60 rows=141 peak_flow_states=320
+case 203 n= 60 rows=158 peak_flow_states=288
+case 204 n= 61 rows=170 peak_flow_states=512
+case 205 n= 61 rows=142 peak_flow_states=324
+case 206 n= 61 rows=139 peak_flow_states=324
+case 207 n= 61 rows=145 peak_flow_states=320
+case 208 n= 61 rows=160 peak_flow_states=288
+case 209 n= 62 rows=150 peak_flow_states=324
+case 210 n= 62 rows=143 peak_flow_states=324
+case 211 n= 62 rows=153 peak_flow_states=320
+case 212 n= 62 rows=147 peak_flow_states=320
+case 213 n= 63 rows=140 peak_flow_states=356
+case 214 n= 63 rows=151 peak_flow_states=324
+case 215 n= 63 rows=145 peak_flow_states=324
+case 216 n= 63 rows=155 peak_flow_states=320
+case 217 n= 63 rows=148 peak_flow_states=320
+case 218 n= 63 rows=146 peak_flow_states=272
+case 219 n= 64 rows=144 peak_flow_states=356
+case 220 n= 64 rows=153 peak_flow_states=324
+case 221 n= 64 rows=148 peak_flow_states=324
+case 222 n= 64 rows=149 peak_flow_states=384
+case 223 n= 64 rows=159 peak_flow_states=320
+case 224 n= 64 rows=156 peak_flow_states=320
+case 225 n= 64 rows=154 peak_flow_states=272
+case 226 n= 64 rows=135 peak_flow_states=64
+case 227 n= 64 rows=138 peak_flow_states=80
+case 228 n= 65 rows=152 peak_flow_states=356
+case 229 n= 65 rows=141 peak_flow_states=356
+case 230 n= 65 rows=157 peak_flow_states=324
+case 231 n= 65 rows=142 peak_flow_states=356
+case 232 n= 65 rows=142 peak_flow_states=356
+case 233 n= 65 rows=136 peak_flow_states=296
+case 234 n= 65 rows=157 peak_flow_states=384
+case 235 n= 65 rows=160 peak_flow_states=320
+case 236 n= 65 rows=158 peak_flow_states=272
+case 237 n= 66 rows=145 peak_flow_states=356
+case 238 n= 66 rows=150 peak_flow_states=420
+case 239 n= 66 rows=140 peak_flow_states=296
+case 240 n= 66 rows=151 peak_flow_states=384
+case 241 n= 66 rows=162 peak_flow_states=320
+case 242 n= 66 rows=160 peak_flow_states=272
+case 243 n= 67 rows=148 peak_flow_states=420
+case 244 n= 67 rows=153 peak_flow_states=356
+case 245 n= 67 rows=147 peak_flow_states=356
+case 246 n= 67 rows=150 peak_flow_states=420
+case 247 n= 67 rows=166 peak_flow_states=548
+case 248 n= 67 rows=150 peak_flow_states=356
+case 249 n= 67 rows=148 peak_flow_states=296
+case 250 n= 67 rows=159 peak_flow_states=384
+case 251 n= 67 rows=161 peak_flow_states=272
+case 252 n= 68 rows=156 peak_flow_states=420
+case 253 n= 68 rows=155 peak_flow_states=356
+case 254 n= 68 rows=164 peak_flow_states=324
+case 255 n= 68 rows=165 peak_flow_states=512
+case 256 n= 68 rows=163 peak_flow_states=384
+case 257 n= 68 rows=152 peak_flow_states=384
+case 258 n= 69 rows=142 peak_flow_states=388
+case 259 n= 69 rows=149 peak_flow_states=420
+case 260 n= 69 rows=159 peak_flow_states=356
+case 261 n= 69 rows=166 peak_flow_states=548
+case 262 n= 69 rows=150 peak_flow_states=356
+case 263 n= 69 rows=140 peak_flow_states=296
+case 264 n= 69 rows=142 peak_flow_states=296
+case 265 n= 69 rows=160 peak_flow_states=384
+case 266 n= 69 rows=147 peak_flow_states=288
+case 267 n= 70 rows=146 peak_flow_states=388
+case 268 n= 70 rows=157 peak_flow_states=420
+case 269 n= 70 rows=143 peak_flow_states=388
+case 270 n= 70 rows=143 peak_flow_states=388
+case 271 n= 70 rows=150 peak_flow_states=296
+case 272 n= 70 rows=167 peak_flow_states=512
+case 273 n= 70 rows=164 peak_flow_states=384
+case 274 n= 70 rows=155 peak_flow_states=288
+case 275 n= 71 rows=164 peak_flow_states=548
+case 276 n= 71 rows=154 peak_flow_states=388
+case 277 n= 71 rows=151 peak_flow_states=420
+case 278 n= 71 rows=148 peak_flow_states=388
+case 279 n= 71 rows=147 peak_flow_states=388
+case 280 n= 71 rows=143 peak_flow_states=388
+case 281 n= 71 rows=151 peak_flow_states=452
+case 282 n= 71 rows=154 peak_flow_states=420
+case 283 n= 71 rows=166 peak_flow_states=356
+case 284 n= 71 rows=142 peak_flow_states=296
+case 285 n= 71 rows=166 peak_flow_states=384
+case 286 n= 71 rows=159 peak_flow_states=288
+case 287 n= 71 rows=139 peak_flow_states=96
+case 288 n= 71 rows=146 peak_flow_states=144
+case 289 n= 72 rows=159 peak_flow_states=420
+case 290 n= 72 rows=156 peak_flow_states=388
+case 291 n= 72 rows=155 peak_flow_states=388
+case 292 n= 72 rows=167 peak_flow_states=580
+case 293 n= 72 rows=155 peak_flow_states=516
+case 294 n= 72 rows=151 peak_flow_states=388
+case 295 n= 72 rows=150 peak_flow_states=296
+case 296 n= 72 rows=171 peak_flow_states=512
+case 297 n= 72 rows=168 peak_flow_states=512
+case 298 n= 72 rows=161 peak_flow_states=288
+case 299 n= 73 rows=150 peak_flow_states=452
+case 300 n= 73 rows=165 peak_flow_states=548
+case 301 n= 73 rows=163 peak_flow_states=420
+case 302 n= 73 rows=160 peak_flow_states=388
+case 303 n= 73 rows=151 peak_flow_states=452
+case 304 n= 73 rows=171 peak_flow_states=644
+case 305 n= 73 rows=170 peak_flow_states=548
+case 306 n= 73 rows=151 peak_flow_states=388
+case 307 n= 73 rows=148 peak_flow_states=296
+case 308 n= 73 rows=154 peak_flow_states=296
+case 309 n= 73 rows=166 peak_flow_states=356
+case 310 n= 73 rows=142 peak_flow_states=296
+case 311 n= 73 rows=162 peak_flow_states=288
+case 312 n= 74 rows=158 peak_flow_states=452
+case 313 n= 74 rows=151 peak_flow_states=452
+case 314 n= 74 rows=179 peak_flow_states=772
+case 315 n= 74 rows=154 peak_flow_states=420
+case 316 n= 74 rows=151 peak_flow_states=388
+case 317 n= 74 rows=170 peak_flow_states=420
+case 318 n= 74 rows=143 peak_flow_states=296
+case 319 n= 74 rows=172 peak_flow_states=512
+case 320 n= 75 rows=152 peak_flow_states=452
+case 321 n= 75 rows=167 peak_flow_states=548
+case 322 n= 75 rows=159 peak_flow_states=452
+case 323 n= 75 rows=167 peak_flow_states=580
+case 324 n= 75 rows=155 peak_flow_states=516
+case 325 n= 75 rows=170 peak_flow_states=548
+case 326 n= 75 rows=150 peak_flow_states=296
+case 327 n= 75 rows=151 peak_flow_states=296
+case 328 n= 75 rows=143 peak_flow_states=296
+case 329 n= 75 rows=140 peak_flow_states=324
+case 330 n= 75 rows=149 peak_flow_states=320
+case 331 n= 76 rows=160 peak_flow_states=452
+case 332 n= 76 rows=155 peak_flow_states=452
+case 333 n= 76 rows=167 peak_flow_states=388
+case 334 n= 76 rows=151 peak_flow_states=296
+case 335 n= 76 rows=143 peak_flow_states=296
+case 336 n= 76 rows=174 peak_flow_states=512
+case 337 n= 76 rows=144 peak_flow_states=324
+case 338 n= 76 rows=157 peak_flow_states=320
+case 339 n= 77 rows=166 peak_flow_states=580
+case 340 n= 77 rows=171 peak_flow_states=548
+case 341 n= 77 rows=164 peak_flow_states=452
+case 342 n= 77 rows=155 peak_flow_states=516
+case 343 n= 77 rows=171 peak_flow_states=644
+case 344 n= 77 rows=155 peak_flow_states=452
+case 345 n= 77 rows=164 peak_flow_states=296
+case 346 n= 77 rows=154 peak_flow_states=296
+case 347 n= 77 rows=178 peak_flow_states=548
+case 348 n= 77 rows=150 peak_flow_states=296
+case 349 n= 77 rows=167 peak_flow_states=388
+case 350 n= 77 rows=151 peak_flow_states=296
+case 351 n= 77 rows=143 peak_flow_states=296
+case 352 n= 77 rows=152 peak_flow_states=324
+case 353 n= 77 rows=146 peak_flow_states=324
+case 354 n= 77 rows=161 peak_flow_states=320
+case 355 n= 78 rows=167 peak_flow_states=580
+case 356 n= 78 rows=163 peak_flow_states=516
+case 357 n= 78 rows=171 peak_flow_states=580
+case 358 n= 78 rows=155 peak_flow_states=452
+case 359 n= 78 rows=170 peak_flow_states=420
+case 360 n= 78 rows=155 peak_flow_states=324
+case 361 n= 78 rows=167 peak_flow_states=388
+case 362 n= 78 rows=154 peak_flow_states=324
+case 363 n= 78 rows=147 peak_flow_states=324
+case 364 n= 78 rows=163 peak_flow_states=320
+case 365 n= 78 rows=141 peak_flow_states=128
+case 366 n= 78 rows=147 peak_flow_states=160
+case 367 n= 78 rows=162 peak_flow_states=272
+case 368 n= 79 rows=154 peak_flow_states=516
+case 369 n= 79 rows=168 peak_flow_states=580
+case 370 n= 79 rows=179 peak_flow_states=772
+case 371 n= 79 rows=171 peak_flow_states=580
+case 372 n= 79 rows=171 peak_flow_states=580
+case 373 n= 79 rows=155 peak_flow_states=452
+case 374 n= 79 rows=166 peak_flow_states=296
+case 375 n= 79 rows=151 peak_flow_states=296
+case 376 n= 79 rows=171 peak_flow_states=452
+case 377 n= 79 rows=155 peak_flow_states=324
+case 378 n= 79 rows=158 peak_flow_states=324
+case 379 n= 79 rows=155 peak_flow_states=324
+case 380 n= 79 rows=164 peak_flow_states=320
+case 381 n= 80 rows=162 peak_flow_states=516
+case 382 n= 80 rows=171 peak_flow_states=580
+case 383 n= 80 rows=151 peak_flow_states=296
+case 384 n= 80 rows=171 peak_flow_states=452
+case 385 n= 80 rows=142 peak_flow_states=356
+case 386 n= 80 rows=159 peak_flow_states=324
+case 387 n= 81 rows=172 peak_flow_states=580
+case 388 n= 81 rows=166 peak_flow_states=516
+case 389 n= 81 rows=171 peak_flow_states=644
+case 390 n= 81 rows=157 peak_flow_states=516
+case 391 n= 81 rows=170 peak_flow_states=296
+case 392 n= 81 rows=166 peak_flow_states=296
+case 393 n= 81 rows=154 peak_flow_states=296
+case 394 n= 81 rows=155 peak_flow_states=324
+case 395 n= 81 rows=151 peak_flow_states=296
+case 396 n= 81 rows=146 peak_flow_states=356
+case 397 n= 81 rows=161 peak_flow_states=324
+case 398 n= 81 rows=153 peak_flow_states=384
+case 399 n= 82 rows=165 peak_flow_states=516
+case 400 n= 82 rows=179 peak_flow_states=580
+case 401 n= 82 rows=171 peak_flow_states=452
+case 402 n= 82 rows=155 peak_flow_states=324
+case 403 n= 82 rows=154 peak_flow_states=356
+case 404 n= 82 rows=148 peak_flow_states=356
+case 405 n= 82 rows=161 peak_flow_states=384
+case 406 n= 83 rows=170 peak_flow_states=644
+case 407 n= 83 rows=157 peak_flow_states=516
+case 408 n= 83 rows=178 peak_flow_states=548
+case 409 n= 83 rows=167 peak_flow_states=296
+case 410 n= 83 rows=157 peak_flow_states=388
+case 411 n= 83 rows=179 peak_flow_states=580
+case 412 n= 83 rows=171 peak_flow_states=452
+case 413 n= 83 rows=156 peak_flow_states=356
+case 414 n= 83 rows=149 peak_flow_states=356
+case 415 n= 83 rows=165 peak_flow_states=384
+case 416 n= 84 rows=179 peak_flow_states=772
+case 417 n= 84 rows=157 peak_flow_states=516
+case 418 n= 84 rows=167 peak_flow_states=296
+case 419 n= 84 rows=155 peak_flow_states=296
+case 420 n= 84 rows=173 peak_flow_states=516
+case 421 n= 84 rows=150 peak_flow_states=420
+case 422 n= 84 rows=160 peak_flow_states=356
+case 423 n= 84 rows=157 peak_flow_states=356
+case 424 n= 84 rows=167 peak_flow_states=384
+case 425 n= 85 rows=174 peak_flow_states=644
+case 426 n= 85 rows=173 peak_flow_states=644
+case 427 n= 85 rows=173 peak_flow_states=644
+case 428 n= 85 rows=173 peak_flow_states=644
+case 429 n= 85 rows=170 peak_flow_states=296
+case 430 n= 85 rows=171 peak_flow_states=324
+case 431 n= 85 rows=157 peak_flow_states=388
+case 432 n= 85 rows=167 peak_flow_states=296
+case 433 n= 85 rows=155 peak_flow_states=296
+case 434 n= 85 rows=143 peak_flow_states=388
+case 435 n= 85 rows=158 peak_flow_states=420
+case 436 n= 85 rows=161 peak_flow_states=356
+case 437 n= 85 rows=169 peak_flow_states=512
+case 438 n= 85 rows=168 peak_flow_states=384
+case 439 n= 85 rows=149 peak_flow_states=192
+case 440 n= 85 rows=163 peak_flow_states=288
+case 441 n= 86 rows=181 peak_flow_states=772
+case 442 n= 86 rows=173 peak_flow_states=516
+case 443 n= 86 rows=171 peak_flow_states=324
+case 444 n= 86 rows=147 peak_flow_states=388
+case 445 n= 86 rows=152 peak_flow_states=420
+case 446 n= 86 rows=163 peak_flow_states=356
+case 447 n= 87 rows=181 peak_flow_states=772
+case 448 n= 87 rows=179 peak_flow_states=580
+case 449 n= 87 rows=181 peak_flow_states=644
+case 450 n= 87 rows=157 peak_flow_states=388
+case 451 n= 87 rows=155 peak_flow_states=388
+case 452 n= 87 rows=149 peak_flow_states=388
+case 453 n= 87 rows=160 peak_flow_states=420
+case 454 n= 87 rows=173 peak_flow_states=512
+case 455 n= 88 rows=181 peak_flow_states=772
+case 456 n= 88 rows=171 peak_flow_states=296
+case 457 n= 88 rows=179 peak_flow_states=580
+case 458 n= 88 rows=173 peak_flow_states=516
+case 459 n= 88 rows=166 peak_flow_states=548
+case 460 n= 88 rows=157 peak_flow_states=388
+case 461 n= 88 rows=164 peak_flow_states=420
+case 462 n= 88 rows=153 peak_flow_states=420
+case 463 n= 88 rows=150 peak_flow_states=388
+case 464 n= 89 rows=178 peak_flow_states=772
+case 465 n= 89 rows=178 peak_flow_states=296
+case 466 n= 89 rows=173 peak_flow_states=388
+case 467 n= 89 rows=181 peak_flow_states=644
+case 468 n= 89 rows=171 peak_flow_states=296
+case 469 n= 89 rows=157 peak_flow_states=296
+case 470 n= 89 rows=151 peak_flow_states=452
+case 471 n= 89 rows=161 peak_flow_states=388
+case 472 n= 89 rows=161 peak_flow_states=420
+case 473 n= 89 rows=158 peak_flow_states=388
+case 474 n= 89 rows=175 peak_flow_states=512
+case 475 n= 90 rows=159 peak_flow_states=452
+case 476 n= 90 rows=168 peak_flow_states=548
+case 477 n= 90 rows=165 peak_flow_states=420
+case 478 n= 90 rows=162 peak_flow_states=388
+case 479 n= 91 rows=181 peak_flow_states=644
+case 480 n= 91 rows=173 peak_flow_states=388
+case 481 n= 91 rows=153 peak_flow_states=452
+case 482 n= 91 rows=167 peak_flow_states=420
+case 483 n= 91 rows=164 peak_flow_states=388
+case 484 n= 91 rows=176 peak_flow_states=512
+case 485 n= 92 rows=179 peak_flow_states=296
+case 486 n= 92 rows=185 peak_flow_states=772
+case 487 n= 92 rows=161 peak_flow_states=452
+case 488 n= 92 rows=172 peak_flow_states=548
+case 489 n= 92 rows=169 peak_flow_states=548
+case 490 n= 92 rows=153 peak_flow_states=256
+case 491 n= 92 rows=165 peak_flow_states=320
+case 492 n= 92 rows=136 peak_flow_states=100
+case 493 n= 93 rows=181 peak_flow_states=644
+case 494 n= 93 rows=179 peak_flow_states=296
+case 495 n= 93 rows=173 peak_flow_states=296
+case 496 n= 93 rows=167 peak_flow_states=580
+case 497 n= 93 rows=165 peak_flow_states=452
+case 498 n= 93 rows=154 peak_flow_states=452
+case 499 n= 93 rows=148 peak_flow_states=324
+case 500 n= 94 rows=162 peak_flow_states=452
+case 501 n= 94 rows=173 peak_flow_states=548
+case 502 n= 94 rows=156 peak_flow_states=324
+case 503 n= 95 rows=181 peak_flow_states=388
+case 504 n= 95 rows=185 peak_flow_states=772
+case 505 n= 95 rows=155 peak_flow_states=516
+case 506 n= 95 rows=169 peak_flow_states=580
+case 507 n= 95 rows=166 peak_flow_states=452
+case 508 n= 95 rows=160 peak_flow_states=324
+case 509 n= 96 rows=163 peak_flow_states=516
+case 510 n= 96 rows=175 peak_flow_states=548
+case 511 n= 96 rows=168 peak_flow_states=452
+case 512 n= 96 rows=162 peak_flow_states=324
+case 513 n= 97 rows=181 peak_flow_states=296
+case 514 n= 97 rows=173 peak_flow_states=580
+case 515 n= 97 rows=167 peak_flow_states=516
+case 516 n= 97 rows=170 peak_flow_states=580
+case 517 n= 97 rows=163 peak_flow_states=324
+case 518 n= 98 rows=185 peak_flow_states=772
+case 519 n= 98 rows=156 peak_flow_states=516
+case 520 n= 99 rows=171 peak_flow_states=644
+case 521 n= 99 rows=164 peak_flow_states=516
+case 522 n= 99 rows=174 peak_flow_states=580
+case 523 n= 99 rows=150 peak_flow_states=356
+case 524 n= 99 rows=169 peak_flow_states=384
+case 525 n= 99 rows=140 peak_flow_states=132
+case 526 n=100 rows=168 peak_flow_states=516
+case 527 n=100 rows=158 peak_flow_states=356
+case 528 n=101 rows=185 peak_flow_states=296
+case 529 n=101 rows=175 peak_flow_states=644
+case 530 n=101 rows=176 peak_flow_states=580
+case 531 n=101 rows=170 peak_flow_states=516
+case 532 n=101 rows=162 peak_flow_states=356
+case 533 n=102 rows=172 peak_flow_states=644
+case 534 n=102 rows=164 peak_flow_states=356
+case 535 n=103 rows=165 peak_flow_states=356
+case 536 n=104 rows=176 peak_flow_states=644
+case 537 n=105 rows=179 peak_flow_states=772
+case 538 n=105 rows=154 peak_flow_states=420
+case 539 n=105 rows=151 peak_flow_states=388
+case 540 n=106 rows=178 peak_flow_states=644
+case 541 n=106 rows=162 peak_flow_states=420
+case 542 n=106 rows=159 peak_flow_states=388
+case 543 n=106 rows=177 peak_flow_states=512
+case 544 n=106 rows=142 peak_flow_states=164
+case 545 n=106 rows=148 peak_flow_states=196
+case 546 n=107 rows=166 peak_flow_states=420
+case 547 n=107 rows=163 peak_flow_states=388
+case 548 n=108 rows=180 peak_flow_states=772
+case 549 n=108 rows=168 peak_flow_states=420
+case 550 n=108 rows=165 peak_flow_states=388
+case 551 n=109 rows=170 peak_flow_states=548
+case 552 n=109 rows=169 peak_flow_states=420
+case 553 n=109 rows=166 peak_flow_states=388
+case 554 n=110 rows=144 peak_flow_states=464
+case 555 n=111 rows=182 peak_flow_states=772
+case 556 n=111 rows=148 peak_flow_states=464
+case 557 n=111 rows=155 peak_flow_states=452
+case 558 n=111 rows=174 peak_flow_states=548
+case 559 n=112 rows=156 peak_flow_states=464
+case 560 n=112 rows=150 peak_flow_states=464
+case 561 n=112 rows=163 peak_flow_states=452
+case 562 n=113 rows=158 peak_flow_states=464
+case 563 n=113 rows=151 peak_flow_states=464
+case 564 n=113 rows=152 peak_flow_states=464
+case 565 n=113 rows=167 peak_flow_states=452
+case 566 n=113 rows=176 peak_flow_states=548
+case 567 n=113 rows=143 peak_flow_states=196
+case 568 n=113 rows=150 peak_flow_states=228
+case 569 n=113 rows=164 peak_flow_states=324
+case 570 n=114 rows=152 peak_flow_states=528
+case 571 n=114 rows=162 peak_flow_states=464
+case 572 n=114 rows=159 peak_flow_states=464
+case 573 n=114 rows=169 peak_flow_states=452
+case 574 n=115 rows=160 peak_flow_states=528
+case 575 n=115 rows=163 peak_flow_states=464
+case 576 n=115 rows=171 peak_flow_states=580
+case 577 n=115 rows=177 peak_flow_states=548
+case 578 n=115 rows=170 peak_flow_states=452
+case 579 n=116 rows=154 peak_flow_states=528
+case 580 n=116 rows=165 peak_flow_states=464
+case 581 n=116 rows=144 peak_flow_states=488
+case 582 n=117 rows=162 peak_flow_states=528
+case 583 n=117 rows=156 peak_flow_states=528
+case 584 n=117 rows=152 peak_flow_states=488
+case 585 n=117 rows=157 peak_flow_states=516
+case 586 n=117 rows=175 peak_flow_states=580
+case 587 n=118 rows=168 peak_flow_states=656
+case 588 n=118 rows=166 peak_flow_states=528
+case 589 n=118 rows=155 peak_flow_states=528
+case 590 n=118 rows=168 peak_flow_states=488
+case 591 n=118 rows=165 peak_flow_states=516
+case 592 n=119 rows=163 peak_flow_states=528
+case 593 n=119 rows=172 peak_flow_states=656
+case 594 n=119 rows=156 peak_flow_states=528
+case 595 n=119 rows=169 peak_flow_states=516
+case 596 n=119 rows=177 peak_flow_states=580
+case 597 n=120 rows=156 peak_flow_states=592
+case 598 n=120 rows=170 peak_flow_states=656
+case 599 n=120 rows=167 peak_flow_states=528
+case 600 n=120 rows=172 peak_flow_states=656
+case 601 n=120 rows=156 peak_flow_states=488
+case 602 n=120 rows=171 peak_flow_states=516
+case 603 n=120 rows=154 peak_flow_states=292
+case 604 n=120 rows=151 peak_flow_states=260
+case 605 n=120 rows=166 peak_flow_states=356
+case 606 n=121 rows=164 peak_flow_states=592
+case 607 n=121 rows=169 peak_flow_states=528
+case 608 n=121 rows=152 peak_flow_states=488
+case 609 n=121 rows=172 peak_flow_states=528
+case 610 n=121 rows=173 peak_flow_states=644
+case 611 n=121 rows=178 peak_flow_states=580
+case 612 n=121 rows=172 peak_flow_states=516
+case 613 n=122 rows=174 peak_flow_states=656
+case 614 n=122 rows=168 peak_flow_states=592
+case 615 n=122 rows=171 peak_flow_states=656
+case 616 n=122 rows=158 peak_flow_states=592
+case 617 n=123 rows=157 peak_flow_states=592
+case 618 n=123 rows=166 peak_flow_states=592
+case 619 n=123 rows=156 peak_flow_states=488
+case 620 n=123 rows=177 peak_flow_states=644
+case 621 n=124 rows=172 peak_flow_states=720
+case 622 n=124 rows=165 peak_flow_states=592
+case 623 n=124 rows=175 peak_flow_states=656
+case 624 n=124 rows=158 peak_flow_states=592
+case 625 n=124 rows=180 peak_flow_states=656
+case 626 n=124 rows=172 peak_flow_states=528
+case 627 n=125 rows=169 peak_flow_states=592
+case 628 n=125 rows=158 peak_flow_states=592
+case 629 n=125 rows=158 peak_flow_states=488
+case 630 n=125 rows=179 peak_flow_states=644
+case 631 n=126 rows=176 peak_flow_states=720
+case 632 n=126 rows=177 peak_flow_states=656
+case 633 n=126 rows=171 peak_flow_states=592
+case 634 n=126 rows=174 peak_flow_states=720
+case 635 n=126 rows=174 peak_flow_states=720
+case 636 n=126 rows=174 peak_flow_states=720
+case 637 n=126 rows=168 peak_flow_states=488
+case 638 n=126 rows=156 peak_flow_states=488
+case 639 n=126 rows=174 peak_flow_states=592
+case 640 n=127 rows=173 peak_flow_states=720
+case 641 n=127 rows=182 peak_flow_states=848
+case 642 n=127 rows=158 peak_flow_states=488
+case 643 n=127 rows=181 peak_flow_states=772
+case 644 n=127 rows=180 peak_flow_states=644
+case 645 n=127 rows=155 peak_flow_states=324
+case 646 n=127 rows=170 peak_flow_states=420
+case 647 n=127 rows=167 peak_flow_states=388
+case 648 n=128 rows=158 peak_flow_states=656
+case 649 n=128 rows=182 peak_flow_states=848
+case 650 n=128 rows=172 peak_flow_states=488
+case 651 n=128 rows=174 peak_flow_states=592
+case 652 n=129 rows=166 peak_flow_states=656
+case 653 n=129 rows=177 peak_flow_states=720
+case 654 n=129 rows=182 peak_flow_states=848
+case 655 n=129 rows=159 peak_flow_states=656
+case 656 n=129 rows=182 peak_flow_states=720
+case 657 n=129 rows=158 peak_flow_states=488
+case 658 n=130 rows=180 peak_flow_states=848
+case 659 n=130 rows=170 peak_flow_states=656
+case 660 n=130 rows=167 peak_flow_states=656
+case 661 n=130 rows=159 peak_flow_states=656
+case 662 n=130 rows=180 peak_flow_states=656
+case 663 n=130 rows=174 peak_flow_states=592
+case 664 n=130 rows=183 peak_flow_states=772
+case 665 n=131 rows=179 peak_flow_states=720
+case 666 n=131 rows=172 peak_flow_states=656
+case 667 n=131 rows=171 peak_flow_states=656
+case 668 n=131 rows=167 peak_flow_states=656
+case 669 n=131 rows=159 peak_flow_states=656
+case 670 n=131 rows=159 peak_flow_states=656
+case 671 n=131 rows=172 peak_flow_states=488
+case 672 n=131 rows=182 peak_flow_states=720
+case 673 n=131 rows=158 peak_flow_states=488
+case 674 n=132 rows=174 peak_flow_states=784
+case 675 n=132 rows=175 peak_flow_states=784
+case 676 n=132 rows=174 peak_flow_states=488
+case 677 n=132 rows=159 peak_flow_states=528
+case 678 n=133 rows=181 peak_flow_states=848
+case 679 n=133 rows=175 peak_flow_states=784
+case 680 n=133 rows=175 peak_flow_states=784
+case 681 n=133 rows=183 peak_flow_states=912
+case 682 n=133 rows=175 peak_flow_states=656
+case 683 n=133 rows=159 peak_flow_states=528
+case 684 n=133 rows=184 peak_flow_states=772
+case 685 n=134 rows=178 peak_flow_states=784
+case 686 n=134 rows=175 peak_flow_states=784
+case 687 n=134 rows=187 peak_flow_states=1040
+case 688 n=134 rows=182 peak_flow_states=720
+case 689 n=134 rows=174 peak_flow_states=488
+case 690 n=134 rows=186 peak_flow_states=848
+case 691 n=134 rows=175 peak_flow_states=656
+case 692 n=134 rows=159 peak_flow_states=528
+case 693 n=134 rows=157 peak_flow_states=388
+case 694 n=134 rows=178 peak_flow_states=548
+case 695 n=134 rows=171 peak_flow_states=452
+case 696 n=135 rows=179 peak_flow_states=784
+case 697 n=135 rows=183 peak_flow_states=912
+case 698 n=135 rows=175 peak_flow_states=656
+case 699 n=135 rows=159 peak_flow_states=528
+case 700 n=135 rows=152 peak_flow_states=464
+case 701 n=136 rows=183 peak_flow_states=848
+case 702 n=136 rows=180 peak_flow_states=784
+case 703 n=136 rows=180 peak_flow_states=488
+case 704 n=136 rows=182 peak_flow_states=720
+case 705 n=136 rows=174 peak_flow_states=488
+case 706 n=136 rows=183 peak_flow_states=784
+case 707 n=136 rows=175 peak_flow_states=656
+case 708 n=136 rows=159 peak_flow_states=488
+case 709 n=136 rows=160 peak_flow_states=464
+case 710 n=137 rows=183 peak_flow_states=912
+case 711 n=137 rows=187 peak_flow_states=1040
+case 712 n=137 rows=183 peak_flow_states=784
+case 713 n=137 rows=164 peak_flow_states=464
+case 714 n=138 rows=182 peak_flow_states=912
+case 715 n=138 rows=186 peak_flow_states=848
+case 716 n=138 rows=175 peak_flow_states=528
+case 717 n=138 rows=183 peak_flow_states=784
+case 718 n=138 rows=166 peak_flow_states=464
+case 719 n=139 rows=183 peak_flow_states=912
+case 720 n=139 rows=182 peak_flow_states=488
+case 721 n=139 rows=175 peak_flow_states=528
+case 722 n=139 rows=167 peak_flow_states=464
+case 723 n=140 rows=187 peak_flow_states=1040
+case 724 n=140 rows=183 peak_flow_states=784
+case 725 n=140 rows=175 peak_flow_states=528
+case 726 n=141 rows=184 peak_flow_states=912
+case 727 n=141 rows=182 peak_flow_states=488
+case 728 n=141 rows=187 peak_flow_states=912
+case 729 n=141 rows=183 peak_flow_states=784
+case 730 n=141 rows=175 peak_flow_states=488
+case 731 n=141 rows=156 peak_flow_states=528
+case 732 n=141 rows=179 peak_flow_states=580
+case 733 n=141 rows=173 peak_flow_states=516
+case 734 n=142 rows=186 peak_flow_states=848
+case 735 n=142 rows=187 peak_flow_states=912
+case 736 n=142 rows=183 peak_flow_states=784
+case 737 n=142 rows=164 peak_flow_states=528
+case 738 n=143 rows=187 peak_flow_states=1040
+case 739 n=143 rows=168 peak_flow_states=528
+case 740 n=144 rows=183 peak_flow_states=528
+case 741 n=144 rows=187 peak_flow_states=912
+case 742 n=144 rows=170 peak_flow_states=528
+case 743 n=145 rows=183 peak_flow_states=528
+case 744 n=145 rows=187 peak_flow_states=912
+case 745 n=145 rows=172 peak_flow_states=656
+case 746 n=145 rows=171 peak_flow_states=528
+case 747 n=146 rows=186 peak_flow_states=1040
+case 748 n=146 rows=186 peak_flow_states=488
+case 749 n=146 rows=183 peak_flow_states=488
+case 750 n=147 rows=187 peak_flow_states=912
+case 751 n=147 rows=158 peak_flow_states=592
+case 752 n=147 rows=176 peak_flow_states=656
+case 753 n=148 rows=189 peak_flow_states=1040
+case 754 n=148 rows=187 peak_flow_states=912
+case 755 n=148 rows=166 peak_flow_states=592
+case 756 n=148 rows=181 peak_flow_states=644
+case 757 n=148 rows=144 peak_flow_states=272
+case 758 n=149 rows=170 peak_flow_states=592
+case 759 n=149 rows=178 peak_flow_states=656
+case 760 n=150 rows=187 peak_flow_states=528
+case 761 n=150 rows=189 peak_flow_states=1040
+case 762 n=150 rows=172 peak_flow_states=592
+case 763 n=151 rows=187 peak_flow_states=488
+case 764 n=151 rows=174 peak_flow_states=720
+case 765 n=151 rows=179 peak_flow_states=656
+case 766 n=151 rows=173 peak_flow_states=592
+case 767 n=152 rows=189 peak_flow_states=1040
+case 768 n=153 rows=159 peak_flow_states=656
+case 769 n=153 rows=178 peak_flow_states=720
+case 770 n=154 rows=189 peak_flow_states=1040
+case 771 n=154 rows=167 peak_flow_states=656
+case 772 n=155 rows=171 peak_flow_states=656
+case 773 n=155 rows=180 peak_flow_states=720
+case 774 n=155 rows=185 peak_flow_states=772
+case 775 n=155 rows=152 peak_flow_states=336
+case 776 n=156 rows=189 peak_flow_states=488
+case 777 n=156 rows=173 peak_flow_states=656
+case 778 n=157 rows=175 peak_flow_states=784
+case 779 n=157 rows=182 peak_flow_states=848
+case 780 n=157 rows=181 peak_flow_states=720
+case 781 n=157 rows=174 peak_flow_states=656
+case 782 n=159 rows=179 peak_flow_states=784
+case 783 n=160 rows=184 peak_flow_states=848
+case 784 n=161 rows=181 peak_flow_states=784
+case 785 n=162 rows=156 peak_flow_states=400
+case 786 n=162 rows=168 peak_flow_states=464
+case 787 n=163 rows=183 peak_flow_states=912
+case 788 n=163 rows=185 peak_flow_states=848
+case 789 n=163 rows=182 peak_flow_states=784
+case 790 n=166 rows=185 peak_flow_states=912
+case 791 n=169 rows=186 peak_flow_states=912
+case 792 n=169 rows=158 peak_flow_states=464
+case 793 n=169 rows=172 peak_flow_states=528
+case 794 n=171 rows=187 peak_flow_states=1040
+case 795 n=175 rows=188 peak_flow_states=1040
+case 796 n=176 rows=159 peak_flow_states=528
+case 797 n=176 rows=180 peak_flow_states=656
+case 798 n=176 rows=174 peak_flow_states=592
+case 799 n=183 rows=182 peak_flow_states=720
+case 800 n=183 rows=175 peak_flow_states=656
+case 801 n=189 rows=160 peak_flow_states=812
+case 802 n=190 rows=168 peak_flow_states=812
+case 803 n=190 rows=186 peak_flow_states=848
+case 804 n=190 rows=183 peak_flow_states=784
+case 805 n=191 rows=172 peak_flow_states=812
+case 806 n=192 rows=174 peak_flow_states=812
+case 807 n=193 rows=176 peak_flow_states=940
+case 808 n=193 rows=175 peak_flow_states=812
+case 809 n=193 rows=160 peak_flow_states=872
+case 810 n=194 rows=176 peak_flow_states=872
+case 811 n=195 rows=180 peak_flow_states=940
+case 812 n=197 rows=182 peak_flow_states=940
+case 813 n=197 rows=184 peak_flow_states=940
+case 814 n=197 rows=187 peak_flow_states=912
+case 815 n=199 rows=184 peak_flow_states=1068
+case 816 n=199 rows=183 peak_flow_states=940
+case 817 n=199 rows=176 peak_flow_states=872
+case 818 n=201 rows=184 peak_flow_states=940
+case 819 n=202 rows=186 peak_flow_states=1068
+case 820 n=202 rows=188 peak_flow_states=1068
+case 821 n=204 rows=189 peak_flow_states=1040
+case 822 n=205 rows=187 peak_flow_states=1068
+case 823 n=205 rows=184 peak_flow_states=872
+case 824 n=205 rows=188 peak_flow_states=1068
+case 825 n=207 rows=188 peak_flow_states=1196
+case 826 n=208 rows=188 peak_flow_states=1068
+case 827 n=209 rows=190 peak_flow_states=1196
+case 828 n=211 rows=189 peak_flow_states=1196
+case 829 n=211 rows=188 peak_flow_states=872
+case 830 n=211 rows=190 peak_flow_states=1196
+case 831 n=213 rows=190 peak_flow_states=1196
+case 832 n=215 rows=190 peak_flow_states=1196
+case 833 n=217 rows=190 peak_flow_states=1324
+case 834 n=217 rows=190 peak_flow_states=872
+case 835 n=218 rows=191 peak_flow_states=1324
+case 836 n=218 rows=160 peak_flow_states=684
+case 837 n=219 rows=191 peak_flow_states=1324
+case 838 n=220 rows=191 peak_flow_states=1324
+case 839 n=221 rows=191 peak_flow_states=1324
+case 840 n=222 rows=191 peak_flow_states=1324
+case 841 n=223 rows=191 peak_flow_states=872
+case 842 n=225 rows=176 peak_flow_states=812
+case 843 n=232 rows=184 peak_flow_states=940
+case 844 n=239 rows=188 peak_flow_states=1068
+case 845 n=246 rows=190 peak_flow_states=1196
+case 846 n=253 rows=191 peak_flow_states=1324
+case 847 n=302 rows=192 peak_flow_states=1640
+All verified, degree 7 cases 847 Pauli row spaces 136897 peak edge states 1640 nonzero errors covered 8148143905337958933053556221135902034109774842247333877919936953520043223610695275234802865

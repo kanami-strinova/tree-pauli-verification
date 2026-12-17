@@ -1,0 +1,20 @@
+frontier2.json 1 profile keys verified
+trees with maximum degree at most 2 1
+max degree 2 maximal 1 by center degree [(2, 1)] by support [(6, 1)]
+frontier3.json 7 profile keys verified
+trees with maximum degree at most 3 196
+max degree 3 maximal 7 by center degree [(2, 4), (3, 3)] by support [(10, 3), (11, 3), (12, 1)]
+frontier4.json 25 profile keys verified
+trees with maximum degree at most 4 81096
+max degree 4 maximal 25 by center degree [(2, 7), (3, 11), (4, 7)] by support [(18, 3), (19, 5), (20, 4), (21, 4), (22, 4), (23, 4), (24, 1)]
+frontier5.json 81 profile keys verified
+degree5.json 81 profile keys and support counts verified
+trees with maximum degree at most 5 297587158
+max degree 5 maximal 81 by center degree [(2, 10), (3, 29), (4, 27), (5, 15)] by support [(34, 3), (35, 5), (36, 4), (37, 6), (38, 7), (39, 9), (40, 6), (41, 5), (42, 6), (43, 9), (44, 5), (45, 5), (46, 5), (47, 5), (48, 1)]
+frontier6.json 260 profile keys verified
+degree6.json 260 profile keys and support counts verified
+trees with maximum degree at most 6 14130843020988
+max degree 6 maximal 260 by center degree [(2, 13), (3, 56), (4, 96), (5, 64), (6, 31)] by support [(66, 3), (67, 5), (68, 4), (69, 6), (70, 7), (71, 9), (72, 6), (73, 7), (74, 9), (75, 14), (76, 10), (77, 11), (78, 13), (79, 14), (80, 9), (81, 8), (82, 9), (83, 13), (84, 9), (85, 11), (86, 12), (87, 14), (88, 7), (89, 6), (90, 7), (91, 12), (92, 6), (93, 6), (94, 6), (95, 6), (96, 1)]
+degree7.json 847 profile keys and support counts verified
+trees with maximum degree at most 7 8836220335853478426
+max degree 7 maximal 847 by center degree [(2, 16), (3, 92), (4, 241), (5, 285), (6, 150), (7, 63)] by support [(130, 3), (131, 5), (132, 4), (133, 6), (134, 7), (135, 9), (136, 6), (137, 7), (138, 9), (139, 14), (140, 10), (141, 11), (142, 13), (143, 14), (144, 9), (145, 10), (146, 12), (147, 18), (148, 14), (149, 17), (150, 20), (151, 23), (152, 15), (153, 15), (154, 18), (155, 26), (156, 19), (157, 19), (158, 21), (159, 23), (160, 15), (161, 12), (162, 15), (163, 19), (164, 15), (165, 18), (166, 20), (167, 22), (168, 14), (169, 15), (170, 17), (171, 26), (172, 17), (173, 17), (174, 19), (175, 20), (176, 10), (177, 9), (178, 10), (179, 16), (180, 10), (181, 14), (182, 15), (183, 18), (184, 8), (185, 7), (186, 8), (187, 15), (188, 7), (189, 7), (190, 7), (191, 7), (192, 1)]

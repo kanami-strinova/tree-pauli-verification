@@ -1,6 +1,6 @@
 # Optimal Pauli verification on trees
 
-[Short-window code and limits](short.md) · [Diameter ≤ 4](radius-two.md) · [Diameter 5](diameter-five.md) · [中文概要](README.zh.md) · [Proof in Chinese](audit/reviewed_theorem.md) · [Algorithm](algorithm.md) · [Reusable tables](universal.md) · [Audit](audit/README.md)
+[Short-window code and limits](short.md) · [Diameter ≤ 4](radius-two.md) · [Diameter 5](diameter-five.md) · [Diameter 6](diameter-six/README.md) · [中文概要](README.zh.md) · [Proof in Chinese](audit/reviewed_theorem.md) · [Algorithm](algorithm.md) · [Reusable tables](universal.md) · [Audit](audit/README.md)
 
 **Research preview. Not peer reviewed.** This repository contains a proposed extremal theorem, finite certificates, verification logs and a protocol generator. The derivations and computations have been internally checked. External peer review and literature priority remain open.
 
@@ -23,6 +23,12 @@ The lower bound uses uniformity of all neighbor patterns whenever the center is 
 
 [Diameter at most four](radius-two.md) admits a closed formula. The local tests alone cease to guarantee the optimal gap at diameter five. We give a [separate exact construction for diameter five](diameter-five.md) using the central edge and an explicit check of crossing parities. The automatic solver returns a minimum-support protocol in both ranges. For larger diameters it provides an upper bound. See [prior results and overlaps](prior-results.md) before attributing novelty to any special case.
 
+### Diameter six
+
+The separate [diameter-six solver](diameter-six/solve6.py) accepts a list of arms. Each number in an arm counts the leaves of one second-level vertex. An empty arm is a leaf adjacent to the center. The [local formula](diameter-six/local.md) bounds the number of settings even with arbitrary positive weights. We prove equality for all trees of diameter six with maximum degree at most seven, for every two-arm center and for several unbounded-degree families. The [finite proof](diameter-six/finite.md) uses 1,221 representative trees. The [lifting argument](diameter-six/lift.md) preserves the gap while growing branches. The [large-parameter proof](diameter-six/large-core.md) gives a finite bound on the size of a possible counterexample. The general equality is still open. If it fails, [a counterexample exists](diameter-six/large-core.md) with center degree 3 to 8, maximum degree 8 to 21 and at most 1,289 vertices.
+
+The solver reports `minimum: null` outside the proved cases. For a probabilistic existence proof, use `--summary` to obtain the minimum and the forced [probability distribution](diameter-six/probabilities.md). The solver does not generate a table in that branch. The new proofs are in Chinese and the Python code uses English. See the [verification instructions](diameter-six/README.md).
+
 ## Try it
 
 Use Python 3.10 or later with the standard library. Run from this directory.
@@ -30,6 +36,8 @@ Use Python 3.10 or later with the standard library. Run from this directory.
 ```sh
 python -B tools/solve.py examples/diameter5.txt --check > five.json
 python -B tools/check_five.py
+python -B diameter-six/solve6.py "[[7],[3],[]]" --check > d6.json
+python -B diameter-six/solve6.py "[[7],[7],[5,5,5,5,5],[6],[],[]]" --summary
 python -B tools/solve.py examples/double_star4.txt --check > protocol.json
 python -B tools/solve.py examples/double_star9.txt --seed 37 --check > protocol9.json
 python -B tools/solve.py examples/fork9.txt --check > fork.json
@@ -37,7 +45,7 @@ python -B -m unittest discover -s tools -v
 python -B audit/audit.py
 ```
 
-An edge list has one pair of whitespace-separated integers per line, labels $0$ through $n-1$, and optional `#` comments. Omit the filename to read standard input. JSON goes to standard output. Diagnostics go to standard error. Positions in each `pauli` string follow vertex order. Each probability equals its integer `numerator` divided by the common `denominator`. Identical words are merged.
+For `tools/solve.py`, an edge list has one pair of whitespace-separated integers per line, labels $0$ through $n-1$, and optional `#` comments. Omit the filename to read standard input. JSON goes to standard output. Diagnostics go to standard error. Positions in each `pauli` string follow vertex order. Each probability equals its integer `numerator` divided by the common `denominator`. Identical words are merged.
 
 * Auto mode first solves diameter at most five exactly, including the minimum number of settings. Otherwise at degrees 1–8 it uses fixed certificates. At degree 3 it uses a 16-slot unequal-weight construction. The 12-setting question for all subcubic trees is open.
 * For the remaining trees at degrees 9 and above, the generator checks the local conditions of the proof on the actual tree and repairs violations by resampling. The optional seed is for reproducible pseudorandom examples. Resource demands increase rapidly with degree and with the number of nearby branches.

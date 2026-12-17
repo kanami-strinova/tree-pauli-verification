@@ -1,0 +1,7 @@
+catalog 4 relabelings 33 cumulative rows 598
+catalog 5 relabelings 81 cumulative rows 3900
+catalog 6 relabelings 260 cumulative rows 24972
+catalog 7 relabelings 847 cumulative rows 161869
+direct Pauli checks for all n<=13, D<=7: 649
+all 196 subcubic inputs projected and checked
+double brooms, two arms, lifting, large centers and scope guard passed
