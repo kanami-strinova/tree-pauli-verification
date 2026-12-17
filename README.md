@@ -4,6 +4,14 @@
 
 **Research preview. Not peer reviewed.** This repository contains a proposed extremal theorem, finite certificates, verification logs and a protocol generator. The derivations and computations have been internally checked. External peer review and literature priority remain open.
 
+## Verification beyond trees and at smaller gaps
+
+[Proofs and reproduction guide](extensions/README.md) · [Cactus graphs and cycle rank (PDF)](extensions/cactusnotes.pdf) · [Tree tradeoffs and double stars (PDF)](extensions/gapnotes.pdf)
+
+The new notes propose a uniform finite setting bound at gap $2/3$ for cactus graphs of bounded maximum degree, with no bound on cycle count or length. The argument does not provide a practical value of the bound. At every fixed gap strictly between $1/2$ and $2/3$, the proposed cost on cactus graphs is linear in maximum degree. For arbitrary connected graphs, the upper bound also depends on the cycle rank $k=|E|-|V|+1$.
+
+AI contributed substantially to the derivations, code and exposition. The finite checks cover local certificates and examples. The uniform bounds rely on mathematical arguments that need independent review. To rerun the new checks with Python 3.11 or later and NumPy, run `python -B extensions/verify.py`. The original tree solver is unchanged.
+
 ## What is being counted?
 
 Consider finite trees with at least one edge. A setting specifies an $X$, $Y$ or $Z$ measurement at every vertex. We count distinct positive-probability settings in a nonadaptive protocol with perfect completeness and spectral gap exactly $2/3$. Unequal probabilities are allowed. This count does not determine how many experimental repetitions are needed.
