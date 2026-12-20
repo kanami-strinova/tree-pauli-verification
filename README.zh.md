@@ -4,6 +4,18 @@
 
 **研究预览，未经同行评审。** 下文是经过内部复核的研究结论，仍需外部审稿，不能据此保证文献优先权。
 
+## 随机正则二分图态的临界谱隙
+
+[Lean 证明与复算方法](critical-gap/README.md) · [按原问题写出的命题](critical-gap/Direct.lean) · [证明路线](critical-gap/Proof.md) · [内核重放](critical-gap/verification.txt) · [文献对照](critical-gap/Related.md)
+
+固定 $d$，在每侧有 $N$ 点的带标号简单 $d$ 正则二分图上均匀抽样。要求非自适应局部 Pauli 测量让目标态必过。若存在与 $N$ 无关的设置数上限，使达到某谱隙的概率随 $N$ 增大趋于 1，就把该谱隙计入可达集合。其上确界记为 $\gamma_d$。预算可依赖度数和目标谱隙，方案可依图选择。Lean 证明给出
+
+$$
+\lim_{d\to\infty}\frac{d^2}{\ln d}\left(\gamma_d-\frac12\right)=2.
+$$
+
+两侧的成功概率极限也已形式化。这里没有给出每个固定度数的精确值。AI 深度参与了推导、代码和复核。
+
 ## 度序列相同，最优验证代价可相差无界
 
 [正则图与细分图](regular-graphs/README.md) · [十页证明](regular-graphs/regularnotes.pdf)

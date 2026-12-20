@@ -4,6 +4,18 @@
 
 **Research preview. Not peer reviewed.** This repository contains a proposed extremal theorem, finite certificates, verification logs and a protocol generator. The derivations and computations have been internally checked. External peer review and literature priority remain open.
 
+## Critical gap on random regular bipartite graphs
+
+[Lean proof and reproduction](critical-gap/README.md) · [Direct statement](critical-gap/Direct.lean) · [Kernel replay](critical-gap/verification.txt) · [Related work](critical-gap/Related.md)
+
+Fix $d$ and draw a uniform labelled simple $d$-regular bipartite graph with $N$ vertices per side. Let $\gamma_d$ be the supremum of gaps achievable with probability tending to one as $N$ grows, with a fixed budget of distinct nonadaptive local Pauli settings and perfect completeness. The budget may depend on the degree and gap. Each graph may use a different protocol. The Lean proof gives
+
+$$
+\lim_{d\to\infty}\frac{d^2}{\ln d}\left(\gamma_d-\frac12\right)=2.
+$$
+
+The proof also establishes the probability limits on both sides of the leading coefficient. AI contributed extensively to the mathematics, code and checks. This result does not give an exact value for each fixed degree.
+
 ## Same degree sequence, unbounded separation
 
 [Regular graphs and subdivisions](regular-graphs/README.md) · [Proof in Chinese](regular-graphs/regularnotes.pdf)

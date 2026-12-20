@@ -1,0 +1,12 @@
+name = "criticalPauliGap"
+version = "0.1.0"
+defaultTargets = ["GraphProof"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "GraphProof"
+roots = ["Audit", "Closure", "Collision", "Config", "Core", "CritBaseline", "CritBasis", "CritBridge", "CritCluster", "CritCoins", "CritCompress", "CritCompressCell", "CritCompressConfig", "CritCompressCore", "CritCompressCost", "CritCompressMoment", "CritCompressOverhead", "CritCompressPair", "CritCompressPeel", "CritCompressSimple", "CritCompressTables", "CritCompressWhp", "CritConc", "CritConcBlock", "CritConcMoment", "CritConclusion", "CritDraw", "CritForest", "CritForestCount", "CritForestCut", "CritForestGraph", "CritForestPair", "CritForestTest", "CritForestWhp", "CritGap", "CritGeometry", "CritHalo", "CritInner", "CritInnerEmbed", "CritInnerGrow", "CritInnerLeaf", "CritInnerShared", "CritInnerSquare", "CritKL", "CritKLCross", "CritKLFinite", "CritKLFirst", "CritKLFlat", "CritKLHits", "CritKLLikelihood", "CritKLMarked", "CritKLMatch", "CritKLMoments", "CritKLNear", "CritKLOcc", "CritKLOptimum", "CritKLRecords", "CritKLScale", "CritKLSecond", "CritKLSufficient", "CritKLTable", "CritLayers", "CritLimit", "CritModel", "CritPad", "CritPalette", "CritPatch", "CritRegions", "CritRepair", "CritRepairFew", "CritRepairFour", "CritRepairLocal", "CritRepairPalette", "CritRepairSwitch", "CritRepairTail", "CritRepairTransfer", "CritRepairWhp", "CritScale", "CritStars", "CritSupport", "CritTail", "CritThreshold", "CritUpper", "CritUpperFinal", "Critical", "Density", "Direct", "Dual", "Extension", "Extraction", "Factor", "Internal", "LocalWeight", "LogBound", "Main", "MassEstimate", "Matching", "PairClass", "Peel", "Ports", "Protocol", "QBorn", "QGraph", "QState", "Quantum", "Qubit", "Rank", "Restricted", "RowMass", "Sampling", "SideClass", "SimpleConfig", "Sizes", "TwoSide", "Uniform", "Weights"]
